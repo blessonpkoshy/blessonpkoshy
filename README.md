@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Blesson P Koshy
 
-### Full-Stack Software Engineer | React | Next.js | TypeScript | Node.js
+### Full-Stack Software Engineer | Data Engineer
 
 I'm a software engineer with 5+ years of experience across software development, backend engineering, full-stack applications and data engineering.
 
@@ -100,6 +100,8 @@ A blockchain-focused development project exploring decentralised technologies an
 I'm expanding my portfolio with modern web applications, focusing on responsive interfaces, backend APIs, authentication and database integration.
 
 **Technologies:** React, Next.js, TypeScript, Node.js and SQL databases
+
+[![Live Client Project](https://dynastyfoodsltd.com/)
 
 ---
 
