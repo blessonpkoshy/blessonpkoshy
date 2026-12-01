@@ -101,7 +101,7 @@ I'm expanding my portfolio with modern web applications, focusing on responsive 
 
 **Technologies:** React, Next.js, TypeScript, Node.js and SQL databases
 
-[![Live Client Project](https://dynastyfoodsltd.com/)
+[Live Client Project](https://dynastyfoodsltd.com/)
 
 ---
 
